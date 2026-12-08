@@ -1,7 +1,5 @@
 # Musical Phrase Segmentation
 
-**Master's Dissertation – MEIC 2026/2027**
-
 ## Overview
 
 This repository contains the source code developed as part of a Master's dissertation.
